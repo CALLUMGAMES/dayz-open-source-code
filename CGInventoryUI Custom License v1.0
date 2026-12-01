@@ -1,0 +1,73 @@
+CGInventoryUI Custom License v1.0
+
+Copyright (c) 2026 CALLUMGAMES (CGDEV) ("the Author").
+All rights reserved except as granted below.
+
+Official sources (the only official places to get this mod):
+  Steam Workshop:       https://steamcommunity.com/sharedfiles/filedetails/?id=3848591374
+  GitHub:               https://github.com/CALLUMGAMES/dayz-open-source-code
+  Author's Steam page:  https://steamcommunity.com/profiles/76561198372933790/
+
+1. WHAT YOU MAY DO
+   a. Run the official Steam Workshop version on your own DayZ server(s),
+      free of charge to players.
+   b. Include the official Workshop version in server mod packs, Workshop
+      collections, launcher packs and host mod lists, provided you follow the
+      credit requirements in section 3.
+   c. Download the source from GitHub and modify it for your own server
+      (colours, layout, artwork, prefix name) and run your modified build on
+      your own server(s).
+   d. Fork the GitHub repository to customise it or to submit a pull request.
+      Public forks must keep this licence file and the credits intact.
+   e. Run it on a server that offers donations, perks or ranks. The mod itself
+      and access to it must still be free (see section 2a).
+
+2. WHAT YOU MAY NOT DO
+   a. Sell, resell, rent or charge for this mod, its source, or any modified
+      version of it, or put it behind a paywall, paid tier or paid download.
+   b. Upload, re-upload or mirror this mod (original or modified, in whole or
+      in part) to the Steam Workshop or to any other distribution site under
+      any account other than the Author's own Steam profile. The Workshop
+      version is published only by the Author.
+   c. Publicly redistribute compiled copies (.pbo) of this mod or of modified
+      builds. Share a link to the official pages instead.
+   d. Claim this mod as your own work, or remove or hide the credits.
+
+3. CREDIT (required)
+   Any mod pack, collection, server listing, website or description that
+   includes this mod must show, in a place players can see:
+     - the name "CGInventoryUI" and the Author's name, and
+     - links to BOTH the official Steam Workshop page and the official GitHub
+       repository.
+   Modified versions used on your own server must keep the credits in the
+   source file headers.
+
+4. REQUEST (not a condition of this licence)
+   If you use the Workshop version, please like and favourite the Workshop
+   page and star the GitHub repository. It helps the project and is very much
+   appreciated.
+
+5. THIRD-PARTY CONTENT
+   a. The artwork used in the Author's Workshop release is not included in this
+      repository and is not licensed to you under this licence. If you
+      customise the mod, use artwork you own or are licensed to use.
+   b. The layout files in this repository are modified copies of layout files
+      from DayZ, which belongs to Bohemia Interactive a.s. This project is not
+      affiliated with or endorsed by Bohemia Interactive. DayZ is a trademark
+      of Bohemia Interactive a.s.
+   c. Nothing in this licence grants you rights to the above third-party
+      content.
+
+6. NO WARRANTY
+   This mod is provided "as is", without warranty of any kind. The Author is
+   not liable for any damage, data loss, server problems or other claims
+   arising from its use.
+
+7. TERMINATION
+   If you break these terms, your permission to use this mod ends
+   automatically. The Author may also ask you, or the platform hosting your
+   copy, to remove it.
+
+8. PERMISSIONS
+   Want something this licence does not allow (for example hosting a modified
+   version publicly)? Ask first: Discord - CG MODS OFFICIAL, https://discord.gg/kjAj8R6fTH.
